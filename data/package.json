@@ -1,0 +1,15 @@
+{
+  "build": "wmac-5761bd",
+  "stack": [
+    "php",
+    "csharp",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 665,
+  "rev": "gh9z-044d"
+}
