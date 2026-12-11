@@ -1,0 +1,7 @@
+# wmac-5761bd
+.bundle/
+.DS_Store
+composer.lock
+*.gem
+*.log
+# rbum-9697
