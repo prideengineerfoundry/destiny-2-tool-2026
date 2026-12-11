@@ -1,0 +1,9 @@
+name: sh-wmac5761bd
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# cmr2-8c97
