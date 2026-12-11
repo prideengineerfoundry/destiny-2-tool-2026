@@ -1,0 +1,5 @@
+# destiny-2-tool-2026 gems (build wmac-5761bd)
+source "https://rubygems.org"
+
+gem "rspec"
+# fj77-9e61
