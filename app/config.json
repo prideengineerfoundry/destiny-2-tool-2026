@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Destiny2Tool2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "t489-5e8f"
+}
